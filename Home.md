@@ -63,7 +63,7 @@ Outre le fichier **package.json** qui contient tous les dépendances du projet, 
 -   Usage
 -   Version utilisée
 
-> Un référentiel des librairies doit être color:#aaccdd créé et accessible à tous.
+> Un référentiel des librairies doit être color:red créé et accessible à tous.
 
 ```mermaid
 graph LR;
